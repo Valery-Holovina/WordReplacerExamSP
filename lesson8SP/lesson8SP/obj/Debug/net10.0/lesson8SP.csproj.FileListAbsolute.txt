@@ -1,0 +1,14 @@
+/Users/valery/Desktop/С#/lesson8SP/lesson8SP/bin/Debug/net10.0/lesson8SP
+/Users/valery/Desktop/С#/lesson8SP/lesson8SP/bin/Debug/net10.0/lesson8SP.deps.json
+/Users/valery/Desktop/С#/lesson8SP/lesson8SP/bin/Debug/net10.0/lesson8SP.runtimeconfig.json
+/Users/valery/Desktop/С#/lesson8SP/lesson8SP/bin/Debug/net10.0/lesson8SP.dll
+/Users/valery/Desktop/С#/lesson8SP/lesson8SP/bin/Debug/net10.0/lesson8SP.pdb
+/Users/valery/Desktop/С#/lesson8SP/lesson8SP/obj/Debug/net10.0/lesson8SP.GeneratedMSBuildEditorConfig.editorconfig
+/Users/valery/Desktop/С#/lesson8SP/lesson8SP/obj/Debug/net10.0/lesson8SP.AssemblyInfoInputs.cache
+/Users/valery/Desktop/С#/lesson8SP/lesson8SP/obj/Debug/net10.0/lesson8SP.AssemblyInfo.cs
+/Users/valery/Desktop/С#/lesson8SP/lesson8SP/obj/Debug/net10.0/lesson8SP.csproj.CoreCompileInputs.cache
+/Users/valery/Desktop/С#/lesson8SP/lesson8SP/obj/Debug/net10.0/lesson8SP.dll
+/Users/valery/Desktop/С#/lesson8SP/lesson8SP/obj/Debug/net10.0/refint/lesson8SP.dll
+/Users/valery/Desktop/С#/lesson8SP/lesson8SP/obj/Debug/net10.0/lesson8SP.pdb
+/Users/valery/Desktop/С#/lesson8SP/lesson8SP/obj/Debug/net10.0/lesson8SP.genruntimeconfig.cache
+/Users/valery/Desktop/С#/lesson8SP/lesson8SP/obj/Debug/net10.0/ref/lesson8SP.dll

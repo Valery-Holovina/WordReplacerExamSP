@@ -1,0 +1,6 @@
+=== REPORT ===
+/Users/valery/Desktop/С#/lesson8SP/lesson8SP/TestScan/file1.txt | 11 bytes | replacements: 1
+/Users/valery/Desktop/С#/lesson8SP/lesson8SP/TestScan/file2.txt | 32 bytes | replacements: 2
+
+Top 10 forbidden words:
+love : 3

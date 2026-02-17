@@ -1,0 +1,3 @@
+=== REPORT ===
+
+Top 10 forbidden words:
